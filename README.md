@@ -68,11 +68,4 @@ Python, PyTorch, torchvision, pydicom, OpenCV, albumentations, scikit-learn, pan
 - Load pretrained weights from an attached Kaggle dataset.
 - Use more slices and combine sagittal, coronal and axial views.
 
-## Disclaimer
 
-This is a learning project and is not intended for clinical use.
-
-
-
-**Mehwish**, B.Tech CSE (AI/ML), D.Y. Patil University  
-GitHub: [@MehwishAlam123](https://github.com/MehwishAlam123)
